@@ -16,9 +16,9 @@ function folder() {
 // Harus sama dengan `tracks` di src/pages/ai-mentorship.astro.
 // close: pendaftaran ditutup mulai tanggal ini 00.00 WIB, yaitu hari pertemuan fundamental (H-1 masih buka).
 const TRACKS = {
-  finance: { free: 2, paid: 4, close: '2026-12-08' },
-  marketing: { free: 2, paid: 4, close: '2026-12-08' },
-  hr: { free: 2, paid: 4, close: '2026-12-08' },
+  finance: { free: 3, paid: 3, close: '2026-12-08' },
+  marketing: { free: 3, paid: 3, close: '2026-12-08' },
+  hr: { free: 3, paid: 3, close: '2026-12-08' },
   management: { free: 0, paid: 6, close: '2026-12-08' },
 };
 

@@ -2,7 +2,7 @@
   "anchor": "Untuk perusahaan, saya membawakan materi serupa dalam format training inhouse seharga Rp15 juta per sesi 3 jam. Lewat mentorship ini, kamu bisa mengikutinya secara tatap muka dengan biaya Rp200.000.",
   "cta": "Pilih track dan daftar",
   "freeBullets": [
-    "Tersedia 2 kursi per track untuk Finance, Marketing, dan HR (tidak ada untuk track Management).",
+    "Tersedia 3 kursi per track untuk Finance, Marketing, dan HR (tidak ada untuk track Management).",
     "Bayar commitment fee Rp200.000 saat daftar, dikembalikan penuh jika hadir di kedua pertemuan atau tidak lolos seleksi.",
     "Kabar hasil seleksi dikirim paling lambat H-1 sebelum pertemuan pertama."
   ],
@@ -76,8 +76,8 @@
       "title": "Connectors dan plugins"
     },
     {
-      "desc": "Mengerjakan tugas kompleks langsung di file kerjamu, termasuk membuat web atau tool sederhana sendiri.",
-      "title": "Cowork dan Claude Code"
+      "title": "AI agent di komputermu",
+      "desc": "Mengerjakan tugas kompleks langsung di file kerjamu, termasuk membuat web atau tool sederhana sendiri, dengan Cowork dan Claude Code, Antigravity, atau Codex."
     },
     {
       "desc": "Merangkai langkah kerja menjadi alur yang berjalan konsisten untuk pekerjaan berulang.",
